@@ -1,0 +1,53 @@
+# secrets
+token
+*.token
+*.key
+*.pem
+*.pw
+*.keystore
+adb_keys
+*.keys
+credentials*
+.env*
+cookies*
+node.token
+*.sqlite
+*.sqlite3
+*.db
+# state
+state/
+logs/
+receipts*.jsonl
+# build/deps
+target/
+build/
+dist/
+node_modules/
+.venv/
+venv/
+*-venv/
+.*-venv/
+__pycache__/
+*.pyc
+*.apk
+*.dex
+*.so
+*.o
+*.class
+# large/binary
+*.zip
+*.img
+*.bin
+*.gguf
+*.tar*
+*.7z
+# manual backups
+*.bak
+*.bak[0-9]*
+*.broken
+backup-*/
+pre-*/
+# browser profiles
+profile*/
+firefox*/
+# sample logs under samples/ are intentionally tracked
